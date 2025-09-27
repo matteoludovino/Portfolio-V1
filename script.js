@@ -48,7 +48,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const dots = document.querySelectorAll('.dot');
 
     function updateCarrossel() {
-        const cardWidth = cards[0].offsetWidth + 40; // Largura do card + margem
+        const cardWidth = cards[0].offsetWidth + 40;
         const translateX = -currentIndex * cardWidth * cardsPerView;
         carrossel.style.transform = `translateX(${translateX}px)`;
 
